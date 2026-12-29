@@ -1733,88 +1733,116 @@ http://123tv.pro:80/play/live.php?mac=00:1A:79:BD:C5:7D&stream=1072865&extension
 #EXTINF:-1 group-title="Diamond",Ultra 09
 http://123tv.pro:80/play/live.php?mac=00:1A:79:BD:C5:7D&stream=1072866&extension=ts&play_token=rq85ze6TNm
 
-#EXTINF:-1 group-title="FuxTV",Adult
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944023&extension=ts&play_token=FDPefjGzdL
 #EXTINF:-1 group-title="FuxTV",Adult 1
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944040&extension=ts&play_token=ce6i8oc0Tf
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:4D:04:73&stream=856214&extension=ts&play_token=2Wz5pRQKRe
 #EXTINF:-1 group-title="FuxTV",Adult 2
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944021&extension=ts&play_token=0pEG0SFFqM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939607&extension=ts&play_token=2FViaut9hk
 #EXTINF:-1 group-title="FuxTV",Adult 3
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944030&extension=ts&play_token=Bpx25mBAXn
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939606&extension=ts&play_token=Yp4xSXuVnm
 #EXTINF:-1 group-title="FuxTV",Adult 4
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944009&extension=ts&play_token=Q8QzmnXUrW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939605&extension=ts&play_token=Plj1tVwTtW
 #EXTINF:-1 group-title="FuxTV",Adult 5
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944025&extension=ts&play_token=iCGW9vr7dG
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939604&extension=ts&play_token=CF6FjB2aqk
 #EXTINF:-1 group-title="FuxTV",Adult 6
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944014&extension=ts&play_token=VSD6qHYHCH
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939602&extension=ts&play_token=U46TtMYqEA
 #EXTINF:-1 group-title="FuxTV",Adult 7
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944007&extension=ts&play_token=tY7WQScwN3
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939601&extension=ts&play_token=zkgriMk3Ip
 #EXTINF:-1 group-title="FuxTV",Adult 8
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944008&extension=ts&play_token=V4zfpxZ41y
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939600&extension=ts&play_token=bLvBGdzz0A
 #EXTINF:-1 group-title="FuxTV",Adult 9
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=943985&extension=ts&play_token=K2TUSNM7du
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939599&extension=ts&play_token=eoByk5NXBv
 #EXTINF:-1 group-title="FuxTV",Adult 10
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944045&extension=ts&play_token=UAYvhhTfI9
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939598&extension=ts&play_token=nsFPWMO3mE
 #EXTINF:-1 group-title="FuxTV", Adult 11
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944045&extension=ts&play_token=UAYvhhTfI9
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939597&extension=ts&play_token=3vurR9Gx12
 #EXTINF:-1 group-title="FuxTV", Adult 12
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944010&extension=ts&play_token=LpU6j2D1x5
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939596&extension=ts&play_token=kNUxZuLBsk
 #EXTINF:-1 group-title="FuxTV", Adult 13
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944022&extension=ts&play_token=fmzatqsjBR
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939595&extension=ts&play_token=QoCQkpw9vV
 #EXTINF:-1 group-title="FuxTV", Adult 14
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944011&extension=ts&play_token=Rz1820SUFJ
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939594&extension=ts&play_token=6zefiBwYg3
 #EXTINF:-1 group-title="FuxTV", Adult 15
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944029&extension=ts&play_token=a4xo7o916t
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939593&extension=ts&play_token=91rcpITE4X
 #EXTINF:-1 group-title="FuxTV", Adult 16
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944019&extension=ts&play_token=c5YOXs74zE
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939592&extension=ts&play_token=cYni2vyBnA
 #EXTINF:-1 group-title="FuxTV", Adult 17
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944012&extension=ts&play_token=RK0IU6D2DM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939591&extension=ts&play_token=8Xi1zvmt9W
 #EXTINF:-1 group-title="FuxTV", Adult 18
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944033&extension=ts&play_token=ER3iAY9kf0
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939590&extension=ts&play_token=7ZlHOKcOZg
 #EXTINF:-1 group-title="FuxTV", Adult 19
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944035&extension=ts&play_token=0wfLuRHXZK
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939589&extension=ts&play_token=QxsLRJW1LW
 #EXTINF:-1 group-title="FuxTV", Adult 20
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944036&extension=ts&play_token=YyYD9EiPUI
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939588&extension=ts&play_token=SGCLxUZKJi
 #EXTINF:-1 group-title="FuxTV", Adult 21
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=943979&extension=ts&play_token=qBSR8Zmut9
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939587&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 22
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944013&extension=ts&play_token=11oLSuJrNN
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939586&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 23
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944028&extension=ts&play_token=aqJcShCWxS
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939585&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 24
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944026&extension=ts&play_token=lY7leCFaHe
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939584&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 26
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944015&extension=ts&play_token=aQHEKFy035
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939583&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 27
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944041&extension=ts&play_token=ysDNsxU5Y4
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939582&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", Adult 28
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944042&extension=ts&play_token=IYFoIiEThz
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939581&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", FM Therapy 1
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944039&extension=ts&play_token=gXQyeyOkXk
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939580&extension=ts&play_token=Lka83xdDDc
 #EXTINF:-1 group-title="FuxTV", FM Therapy 2
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944043&extension=ts&play_token=xYCPfu6oBk
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939579&extension=ts&play_token=oLR0vJ8rsP
 #EXTINF:-1 group-title="FuxTV", FM Therapy 3
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944044&extension=ts&play_token=E7J7ePRujx
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939578&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV", FM Therapy 4
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944031&extension=ts&play_token=LxJT8cwwe6
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939577&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV", FM Therapy 5
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=944032&extension=ts&play_token=nxcw1SM1aX
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939576&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 6
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=943991&extension=ts&play_token=2ayFiAxsyn
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939575&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 7
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686338&extension=ts&play_token=2c65hkRAMP
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939574&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 8
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686342&extension=ts&play_token=ncnfTpGtDk
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939573&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 9
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686381&extension=ts&play_token=IH2Se1K2uo
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939572&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 10
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686397&extension=ts&play_token=koaxPbPruw
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939571&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 11
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686399&extension=ts&play_token=rY6Qptn4PC
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939570&extension=ts&play_token=lE9xpdIlHd
 #EXTINF:-1 group-title="FuxTV",FM Therapy 12
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686400&extension=ts&play_token=FnDlSItrgD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939569&extension=ts&play_token=KHLDD1cTxi
 #EXTINF:-1 group-title="FuxTV",FM Therapy 13
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:C7:08:3E&stream=686408&extension=ts&play_token=u0OzxCdcgz
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939568&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 14
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939567&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 15
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939566&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 16
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939565&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 17
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939564&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 18
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939563&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 19
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939562&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 20
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939561&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 21
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939560&extension=ts&play_token=KHLDD1cTxi
+#EXTINF:-1 group-title="FuxTV", FM Therapy 22
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939559&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 23
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939558&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 24
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939557&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 25
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939556&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 26
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939555&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 27
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939554&extension=ts&play_token=3djQdkAl6l
+#EXTINF:-1 group-title="FuxTV", FM Therapy 28
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=939553&extension=ts&play_token=fF4v0ZQpBt
 
 #EXTINF:-1 group-title="Special",Redbox1
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=571443&extension=ts&play_token=lOicgh0qhU
