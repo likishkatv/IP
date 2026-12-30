@@ -1925,126 +1925,138 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=571405&extensio
 #EXTINF:-1 group-title="Special",Redbox40
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=571404&extension=ts&play_token=t51axs810w
 
-#EXTINF:-1 tvg-name="1x" group-title="NovaTV",1x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-dPhgy72PrSCcHlkt-HDgv
-#EXTINF:-1 tvg-name="2x" group-title="NovaTV",2x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_0OCNdArP60U3VXuzHcZnV
-#EXTINF:-1 tvg-name="3x" group-title="NovaTV",3x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-6CWWibnWq-V5GCZCta-ag
-#EXTINF:-1 tvg-name="4x" group-title="NovaTV",4x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-u1YVCpaWXQcNtANHa_YoJ
-#EXTINF:-1 tvg-name="5x" group-title="NovaTV",5x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-f_VAl33OaSY40GdhSfeAr
-#EXTINF:-1 tvg-name="6x" group-title="NovaTV",6x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9Uty9h2H7cX2CS0EphyR_d
-#EXTINF:-1 tvg-name="7x" group-title="NovaTV",7x
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-csYXGfTSG2voA5Dy5Qirc
-#EXTINF:-1 tvg-name="ADULTOS 1" group-title="NovaTV",ADULTOS 1
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_q79c7a2uPSPhF_4V7cFsE
-#EXTINF:-1 tvg-name="ADULTOS 2" group-title="NovaTV",ADULTOS 2
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-_S2Dme1NrBeV3035sYMFa
-#EXTINF:-1 tvg-name="ADULTOS 3" group-title="NovaTV",ADULTOS 3
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9ExevxJfArmS5egepUw5-n
-#EXTINF:-1 tvg-name="ADULTOS 4" group-title="NovaTV",ADULTOS 4
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8H7o7GkLA7kLwUoBLFvsEz
-#EXTINF:-1 tvg-name="ADULTOS 5" group-title="NovaTV",ADULTOS 5
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9BcTIpx5lBvB9yg0QprZsm
-#EXTINF:-1 tvg-name="ADULTOS 6" group-title="NovaTV",ADULTOS 6
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-93U2atURP5atrWibuZNvf
-#EXTINF:-1 tvg-name="ADULTOS 7" group-title="NovaTV",ADULTOS 7
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8RKPKjO8xdJ_picL791wJW
-#EXTINF:-1 tvg-name="ADULTOS 8" group-title="NovaTV",ADULTOS 8
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_0hBkLIHf90whdPEeNj41w
-#EXTINF:-1 xui-id="371070" tvg-name="ADULTOS 9" group-title="NovaTV",ADULTOS 9
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9KoGQqhSd7KyeSwqtVW_7e
-#EXTINF:-1 tvg-name="ADULTOS 10" group-title="NovaTV",ADULTOS 10
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9NzQb--wMJM_dq6DcMP96V
-#EXTINF:-1 tvg-name="ADULTOS 11" group-title="NovaTV",ADULTOS 11
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9LSsaeG_KZU-8iKkqWGEhi
-#EXTINF:-1 tvg-name="ADULTOS 12" group-title="NovaTV",ADULTOS 12
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8pEqmZW1PD9eGm8qxHYBvb
-#EXTINF:-1 tvg-name="ADULTOS 13" group-title="NovaTV",ADULTOS 13
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-LBHKE6HdhH4OIbrEC0pGg
-#EXTINF:-1 tvg-name="ADULTOS 14" group-title="NovaTV",ADULTOS 14
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9caiqaQu1J-n0gyOqpaIaG
-#EXTINF:-1 tvg-name="ADULTOS 15" group-title="NovaTV",ADULTOS 15
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_Dl3NEbMXuZnMJw_zK7KjN
-#EXTINF:-1 tvg-name="ADULTOS 16" group-title="NovaTV",ADULTOS 16
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-8sifLfr4GPken1X5a6GGH
-#EXTINF:-1 tvg-name="ADULTOS 17" group-title="NovaTV",ADULTOS 17
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8C5tmgD81z-vH_n6UrbW1C
-#EXTINF:-1 tvg-name="ADULTOS 18" group-title="NovaTV",ADULTOS 18
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9MVJT51qNZA6_ECjvzf5wK
-#EXTINF:-1 tvg-name="ADULTOS 19" group-title="NovaTV",ADULTOS 19
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_7xRZaQ2sR55vRV0nZvfuC
-#EXTINF:-1 tvg-name="ADULTOS 20" group-title="NovaTV",ADULTOS 20
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-uab-tCnU6R25VMZk7u5xe
-#EXTINF:-1 tvg-name="ADULTOS 21" group-title="NovaTV",ADULTOS 21
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8o0nya4TuEWROqY5w_hjcW
-#EXTINF:-1 tvg-name="ADULTOS 22" group-title="NovaTV",ADULTOS 22
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-dQauIbiij6nkAu7_qeomv
-#EXTINF:-1 tvg-name="ADULTOS 23" group-title="NovaTV",ADULTOS 23
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_KLDg_BvH1sX0ShExFgaT8
-#EXTINF:-1 tvg-name="ADULTOS 24" group-title="NovaTV",ADULTOS 24
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-UsS6ZXUhyORMs0OtjJD2r
-#EXTINF:-1 tvg-name="ADULTOS 25" group-title="NovaTV",ADULTOS 25
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_UqhPPeWvClMs36681xQAG
-#EXTINF:-1 tvg-name="ADULTOS 26" group-title="NovaTV",ADULTOS 26
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8UZUxsaXx4TvzRg8CW9ZrB
-#EXTINF:-1 tvg-name="ADULTOS 27" group-title="NovaTV",ADULTOS 27
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_x4ML9rVtibFCIyY1DgeuC
-#EXTINF:-1 tvg-name="ADULTOS 28" group-title="NovaTV",ADULTOS 28
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-w8y-s6M22pqoqBF7PjM8h
-#EXTINF:-1 tvg-name="ADULTOS 29" group-title="NovaTV",ADULTOS 29
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-IcoTuriKAolV31HY2U0Ol
-#EXTINF:-1 tvg-name="ADULTOS 30" group-title="NovaTV",ADULTOS 30
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8vnvwDkkbUMJFU_fsU-l8j
-#EXTINF:-1 tvg-name="ADULTOS 31" group-title="NovaTV",ADULTOS 31
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8L3D84tuI8ou2JhLIhY_fL
-#EXTINF:-1 tvg-name="ADULTOS 32" group-title="NovaTV",ADULTOS 32
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_FAzofYIYWMGet3qWDWn8b
-#EXTINF:-1 tvg-name="ADULTOS 33" group-title="NovaTV",ADULTOS 33
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8G7hO1oRfmkaM3j-Gt-Ov9
-#EXTINF:-1 tvg-name="ADULTOS 34" group-title="NovaTV",ADULTOS 34
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-a_53ufOEDDXTfiLQX11d2
-#EXTINF:-1 tvg-name="ADULTOS 35" group-title="NovaTV",ADULTOS 35
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9DAf5x7V3hG5EEANns_TJp
-#EXTINF:-1 tvg-name="ADULTOS 36" group-title="NovaTV",ADULTOS 36
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap83_eZCN0uGQeQhxZYruc63
-#EXTINF:-1 tvg-name="ADULTOS 37" group-title="NovaTV",ADULTOS 37
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap95K7h4shGPdTdhW54LdXpo
-#EXTINF:-1 tvg-name="ADULTOS 38" group-title="NovaTV",ADULTOS 38
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_EQv7vb3q8zvq6vsRENFaZ
-#EXTINF:-1 tvg-name="ADULTOS 39" group-title="NovaTV",ADULTOS 39
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9oq3EOQ5rRQcb0zxr6C7DE
-#EXTINF:-1 tvg-name="ADULTOS 40" group-title="NovaTV",ADULTOS 40
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9jeQe1-di1LwPkW9Jgn18R
-#EXTINF:-1 tvg-name="ADULTOS 41" group-title="NovaTV",ADULTOS 41
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9gVesUzUzyB8iQF2NCurgB
-#EXTINF:-1 tvg-name="ADULTOS 42" group-title="NovaTV",ADULTOS 42
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9KPiIOfhwXtlIfNxeF4DYG
-#EXTINF:-1 tvg-name="ADULTOS 43" group-title="NovaTV",ADULTOS 43
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap94riXvIVfLL2qFol9E96jP
-#EXTINF:-1 tvg-name="ADULTOS 44" group-title="NovaTV",ADULTOS 44
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9PRaDnhsIL66d2Xgy1LXu-
-#EXTINF:-1 tvg-name="ADULTOS 45" group-title="NovaTV",ADULTOS 45
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9OJX2rcb2bzOTL4okIyG1u
-#EXTINF:-1 tvg-name="ADULTOS 46" group-title="NovaTV",ADULTOS 46
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8xk4EWM4NP0FZL0zN30dge
-#EXTINF:-1 tvg-name="ADULTOS 47" group-title="NovaTV",ADULTOS 47
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9fTZtviuu1ne8BZmf12S11
-#EXTINF:-1 tvg-name="ADULTOS 48" group-title="NovaTV",ADULTOS 48
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_86PAz7Yb0wdNYHVs001Nh
-#EXTINF:-1 tvg-name="ADULTOS 49" group-title="NovaTV",ADULTOS 49
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap_8UdKANQY1KC56vU0QD90o
-#EXTINF:-1 tvg-name="ADULTOS 50" group-title="NovaTV",ADULTOS 50
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap-BfArF95YxEyMLGbr1d3Cm
-#EXTINF:-1 tvg-name="ADULTOS 51" group-title="NovaTV",ADULTOS 51
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9-Ya2etewk8uxiCFKGecjd
-#EXTINF:-1 tvg-name="ADULTOS 52" group-title="NovaTV",ADULTOS 52
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap9CROE0pZoTbabunPj4nF96
-#EXTINF:-1 tvg-name="ADULTOS 53" group-title="NovaTV",ADULTOS 53
-https://tv.nube-x.xyz:8443/play/zvH8fumDZCmFS7_kSwrgq6_eF9bB3GE8hego-bGFap8ubTTXGjDYp-wKqiVvqN-a
+#EXTINF:-1 group-title="NovaTV",Milf TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850158&extension=ts&play_token=LCfj3Vrww1
+#EXTINF:-1 group-title="NovaTV",Mofos
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850156&extension=ts&play_token=9nEaaO1AZY
+#EXTINF:-1 group-title="NovaTV",Moms Teach Sex
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850155&extension=ts&play_token=8ieyPh6kwV
+#EXTINF:-1 group-title="NovaTV",Monsters of Cock
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850306&extension=ts&play_token=9K5ZL8pzo1
+#EXTINF:-1 group-title="NovaTV",My Daughter's Hot Friend
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850306&extension=ts&play_token=9K5ZL8pzo1
+#EXTINF:-1 group-title="NovaTV",My Pervy Family
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850153&extension=ts&play_token=lsUnWKBGcY
+#EXTINF:-1 group-title="NovaTV",Milf HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850151&extension=ts&play_token=HdgN5GiTDa
+#EXTINF:-1 group-title="NovaTV",Naughty America
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850151&extension=ts&play_token=HdgN5GiTDa
+#EXTINF:-1 group-title="NovaTV",Nubile Films
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850303&extension=ts&play_token=sbZ8WVfbWb
+#EXTINF:-1 group-title="NovaTV",NF
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850148&extension=ts&play_token=FcYv0Y9j4d
+#EXTINF:-1 group-title="NovaTV",Nuru Massage
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850146&extension=ts&play_token=DPX8LvcS4r
+#EXTINF:-1 group-title="NovaTV",Nympho
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850145&extension=ts&play_token=nzrLsxvB0o
+#EXTINF:-1 group-title="NovaTV",O la la
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850143&extension=ts&play_token=SOpY9x1K3Y
+#EXTINF:-1 group-title="NovaTV",O La La
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850144&extension=ts&play_token=TwZOM5YmQ9
+#EXTINF:-1 group-title="NovaTV",Oh Ah
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850142&extension=ts&play_token=FphpasPdGx
+#EXTINF:-1 group-title="NovaTV",Oldtimer
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850141&extension=ts&play_token=nmKRE0ojZu
+#EXTINF:-1 group-title="NovaTV",Ox Ax
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850140&extension=ts&play_token=5MHw3bmdld
+#EXTINF:-1 group-title="NovaTV",Passie XXX
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850139&extension=ts&play_token=VPxUiR2Hvv
+#EXTINF:-1 group-title="NovaTV",Penthouse Quickies
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850134&extension=ts&play_token=DyHhS5xkhL
+#EXTINF:-1 group-title="NovaTV",Pinco Club
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850132&extension=ts&play_token=kBKkzBU7nf
+#EXTINF:-1 group-title="NovaTV",Pinco Club2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850131&extension=ts&play_token=CRXWJkyRuw
+#EXTINF:-1 group-title="NovaTV",Pink Erotic
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850129&extension=ts&play_token=xySPADFNrW
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850128&extension=ts&play_token=78ZDcCidTU
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 3
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850127&extension=ts&play_token=ON1usiF5zd
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 4
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850126&extension=ts&play_token=9lIiTDQBVx
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 5
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850125&extension=ts&play_token=87GcZKqMmx
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 6
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850130&extension=ts&play_token=zasYHR2jx1
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 7
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850124&extension=ts&play_token=BwIgnvsZXZ
+#EXTINF:-1 group-title="NovaTV",Pink Erotic 8
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850123&extension=ts&play_token=cJ2yY9yjUr
+#EXTINF:-1 group-title="NovaTV",Playhouse
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850118&extension=ts&play_token=z79vAuXIoS
+#EXTINF:-1 group-title="NovaTV",POVD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850116&extension=ts&play_token=XZ8Q8n9HXx
+#EXTINF:-1 group-title="NovaTV",Premium Porn
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850115&extension=ts&play_token=Lctw0eaWqh
+#EXTINF:-1 group-title="NovaTV",Princess Cum
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850114&extension=ts&play_token=5dtcBWHnbd
+#EXTINF:-1 group-title="NovaTV",Rivate HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850113&extension=ts&play_token=PrhcymE6lc
+#EXTINF:-1 group-title="NovaTV",RK HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850105&extension=ts&play_token=ty827O3GB0
+#EXTINF:-1 group-title="NovaTV",ЯК TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850104&extension=ts&play_token=s8qW67VlzF
+#EXTINF:-1 group-title="NovaTV",Red XXX
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850103&extension=ts&play_token=XtFYnt86Fn
+#EXTINF:-1 group-title="NovaTV",Redlight
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850102&extension=ts&play_token=J2WVQGP7R2
+#EXTINF:-1 group-title="NovaTV",Redlight HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850101&extension=ts&play_token=aaCjEY5VRC
+#EXTINF:-1 group-title="NovaTV",RK Prime
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850100&extension=ts&play_token=5j1gZyJEm5
+#EXTINF:-1 group-title="NovaTV",RK TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850099&extension=ts&play_token=2cvO4HcHVM
+#EXTINF:-1 group-title="NovaTV",Sexy Hot
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850089&extension=ts&play_token=yzz4ddAiG2
+#EXTINF:-1 group-title="NovaTV",SINmatica
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850086&extension=ts&play_token=ppJW19bqMu
+#EXTINF:-1 group-title="NovaTV",Sinn Sage
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850085&extension=ts&play_token=HwdZVGluBu
+#EXTINF:-1 group-title="NovaTV",Sis Loves Me
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850084&extension=ts&play_token=57WTLCxJLY
+#EXTINF:-1 group-title="NovaTV",Slayed
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850083&extension=ts&play_token=RymlQaDL8i
+#EXTINF:-1 group-title="NovaTV",Super One
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850082&extension=ts&play_token=ZxEmaokD8Y
+#EXTINF:-1 group-title="NovaTV",Taboo
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850080&extension=ts&play_token=ccNEG1Btmw
+#EXTINF:-1 group-title="NovaTV",TBB1
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850079&extension=ts&play_token=XPf76TW3gA
+#EXTINF:-1 group-title="NovaTV",TBB2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850078&extension=ts&play_token=5F9nIRtf6w
+#EXTINF:-1 group-title="NovaTV",The Nudie
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850076&extension=ts&play_token=dxR8UaKVca
+#EXTINF:-1 group-title="NovaTV",Tiny4K FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850075&extension=ts&play_token=ny5R2t1fE2
+#EXTINF:-1 group-title="NovaTV",True Amateurs
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850072&extension=ts&play_token=fW0z4r9Srp
+#EXTINF:-1 group-title="NovaTV",U Bang
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850070&extension=ts&play_token=eatLhd3oLy
+#EXTINF:-1 group-title="NovaTV",Venus TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850068&extension=ts&play_token=BGA8wILAGH
+#EXTINF:-1 group-title="NovaTV",Viv Thomas
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850066&extension=ts&play_token=UzxJOodkk6
+#EXTINF:-1 group-title="NovaTV",Vivid Red
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850065&extension=ts&play_token=4N2EFFQTO8
+#EXTINF:-1 group-title="NovaTV",Vivid Red HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850064&extension=ts&play_token=BUDNGrvGsk
+#EXTINF:-1 group-title="NovaTV",Vivid TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850063&extension=ts&play_token=LEIzlC1BVJ
+#EXTINF:-1 group-title="NovaTV",Vixen
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850062&extension=ts&play_token=IFRIiXFCmC
+#EXTINF:-1 group-title="NovaTV",Vixen HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850061&extension=ts&play_token=kBWtMDTxHg
+#EXTINF:-1 group-title="NovaTV",Wake Up N
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850060&extension=ts&play_token=FiDfa81TfV
+#EXTINF:-1 group-title="NovaTV",Wank it Now
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850059&extension=ts&play_token=YSUDYA4Uy4
+#EXTINF:-1 group-title="NovaTV",XXL
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850052&extension=ts&play_token=mtWZ6L97ky
+#EXTINF:-1 group-title="NovaTV",XY Plus
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850048&extension=ts&play_token=UO3klOLyMN
+#EXTINF:-1 group-title="NovaTV",Zuts
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:13:55:64&stream=850045&extension=ts&play_token=EiWUNO87sq
   
 #EXTINF:-1 group-title="BlueTV",VIXEN
 http://live.cloudstreamiptv.com/live/fp6rcwjbpu/RWnzfp4PrV/1982332.ts
